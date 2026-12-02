@@ -4772,29 +4772,11 @@ a.rede-social:hover {
   background: #fffdfa;
   box-shadow: 0 8px 22px rgba(53, 44, 38, 0.06);
 }
-.oferece-icone {
-  display: grid;
-  width: 30px;
-  height: 30px;
-  place-items: center;
-  margin-bottom: 9px;
-  border-radius: 9px;
-  color: #fff;
-  font-size: 1rem;
-  font-weight: 800;
+.oferece-card img {
+  margin-bottom: 10px;
+  border-radius: 5%;
 }
-.icone-roxo {
-  background: #692bff;
-}
-.icone-azul {
-  background: #078eff;
-}
-.icone-turquesa {
-  background: #00bfb7;
-}
-.icone-violeta {
-  background: linear-gradient(135deg, #8c4bff, #692bff);
-}
+
 .oferece-card h3 {
   margin: 0 0 5px;
   color: #111a34;
